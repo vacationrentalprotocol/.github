@@ -1,4 +1,4 @@
-<h1 align="center">Vacation Rental Protocol</h1>
+<h1 align="center"><img src="./vrp-header.svg" alt="Vacation Rental Protocol" width="100%"></h1>
 <p align="center"><strong>An open protocol for verifying stay offers signed by a host’s domain.</strong></p>
 <p align="center"><a href="https://vacationrentalprotocol.com/implement">Implementation guide</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/spec/v0.1.md">Specification</a> · <a href="https://vacationrentalprotocol.com/verify">Verify an offer</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/CONTRIBUTING.md">Contribute</a></p>
 
