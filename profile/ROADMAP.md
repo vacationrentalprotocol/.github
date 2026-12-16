@@ -10,13 +10,17 @@ This page tracks work across the VRP repositories. The [public draft](https://gi
 - [Verify an offer in a browser](https://vacationrentalprotocol.com/verify) or [use the Node.js library](https://github.com/vacationrentalprotocol/vrp-verify).
 - [Test an independent implementation](https://github.com/vacationrentalprotocol/vrp-spec/tree/main/examples/conformance) against shared examples with expected results.
 
-## Proposals under review
+## Drafts
 
-| Proposal | Where to follow it |
-| --- | --- |
-| VRP 1.0 candidate, schemas and evidence | [Specification #187](https://github.com/vacationrentalprotocol/vrp-spec/pull/187) and [verifier #27](https://github.com/vacationrentalprotocol/vrp-verify/pull/27) |
-| Discovery through links between nodes | [Peers #190](https://github.com/vacationrentalprotocol/vrp-spec/pull/190) |
-| Sending a stay request to a node | [StayIntent #191](https://github.com/vacationrentalprotocol/vrp-spec/pull/191) |
+- [VRP 1.0 candidate, schemas and evidence · vrp-spec #187](https://github.com/vacationrentalprotocol/vrp-spec/pull/187)
+- [StayIntent discovery and HTTP binding · vrp-spec #191](https://github.com/vacationrentalprotocol/vrp-spec/pull/191)
+- [Support for the candidate version and signature names · vrp-verify #27](https://github.com/vacationrentalprotocol/vrp-verify/pull/27)
+
+## Open proposals and governance updates
+
+- [Independent approval, review period and shared custody · vrp-spec #182](https://github.com/vacationrentalprotocol/vrp-spec/pull/182)
+- [Experimental discovery through links between nodes · vrp-spec #190](https://github.com/vacationrentalprotocol/vrp-spec/pull/190)
+- [Proposed update to ADR 0020 status and addendum documenting the review after merge · vrp-spec #218](https://github.com/vacationrentalprotocol/vrp-spec/pull/218)
 
 ## Ideas for contributors
 
