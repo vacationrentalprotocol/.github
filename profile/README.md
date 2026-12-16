@@ -1,38 +1,57 @@
-# Vacation Rental Protocol (VRP)
+<p align="center"><img src="https://raw.githubusercontent.com/vacationrentalprotocol/.github/main/profile/vrp.png" alt="VRP" width="92"></p>
+<h1 align="center">Vacation Rental Protocol</h1>
+<p align="center"><strong>An open protocol for verifying stay offers signed by a host’s domain.</strong></p>
+<p align="center"><a href="https://vacationrentalprotocol.com/implement">Implementation guide</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/spec/v0.1.md">Specification</a> · <a href="https://vacationrentalprotocol.com/verify">Verify an offer</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/CONTRIBUTING.md">Contribute</a></p>
 
-**An open protocol for verifiable vacation rental offers on the host’s own domain.**
+Can an assistant quote this price for these dates and this many guests? VRP lets a booking system or agent check who signed the offer, whether the details have changed and whether the offer is still valid.
 
-VRP gives AI agents, booking systems and independent verifiers a common way to verify a stay offer’s origin, integrity and freshness before presenting it to a guest.
+The host publishes a public key on their domain. The signature covers the dates, guest count, total price, terms and direct booking link. Anyone can verify an offer without an account or a central registry.
 
-A node publishes discovery metadata, verification keys and Ed25519-signed offers containing stay dates, availability, total price, booking conditions, expiry and a direct booking URL.
+## Try a signed offer
 
-**The host’s domain remains the source of truth.**
+[Open the web verifier](https://vacationrentalprotocol.com/verify) or run seven checks locally with Git, Node.js and npm.
 
-Anyone can implement VRP and verify offers independently. Verification requires no HemmaBo account, central trust registry or operator approval.
+```sh
+git clone --depth 1 https://github.com/vacationrentalprotocol/vrp-spec.git
+cd vrp-spec
+npm run verify-vectors
+```
 
-## Start building
+The test confirms a valid signature and rejects a changed offer or an unknown key. It also checks that an expired offer cannot be quoted.
 
-- [Implement a node](https://vacationrentalprotocol.com/implement)
-- [Read the specification](https://github.com/vacationrentalprotocol/vrp-spec)
-- [Run the conformance vectors](https://github.com/vacationrentalprotocol/vrp-spec/tree/main/examples/conformance)
-- [Explore reference and independent implementations](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/IMPLEMENTATIONS.md)
+## Build with VRP
 
-## Origin and governance
+- **Publish offers.** [Set up a node](https://vacationrentalprotocol.com/implement) on the host’s domain and sign an offer.
+- **Verify offers.** [Use the Node.js verifier](https://github.com/vacationrentalprotocol/vrp-verify#usage) in your application.
+- **Test your implementation.** Compare results with the [signed test cases](https://github.com/vacationrentalprotocol/vrp-spec/tree/main/examples/conformance).
 
-Created by **Rouiada Abbas**, VRP is stewarded by [three maintainers](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/MAINTAINERS.md) under [published governance](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/GOVERNANCE.md).
+```sh
+npm install @vacationrentalprotocol/vrp-verify
+```
 
-HemmaBo provides a reference implementation. Independent signing nodes and verifiers are documented alongside it. Implementations do not control access to the standard.
+## Project structure
 
-## Standards participation
+| Project | Contents |
+| --- | --- |
+| [vrp-spec](https://github.com/vacationrentalprotocol/vrp-spec) | Public draft v0.1, [JSON schemas](https://github.com/vacationrentalprotocol/vrp-spec/tree/main/schemas), examples and tests |
+| [vrp-verify](https://github.com/vacationrentalprotocol/vrp-verify) | JavaScript library for checking signatures and whether an offer can be quoted |
 
-- **IANA:** `vacation-rental.json` is [provisionally registered](https://www.iana.org/assignments/well-known-uris/) in the Well-Known URIs registry.
-- **W3C community work:** Rouiada Abbas participates in the [Agent Conformance and Benchmarking Community Group](https://www.w3.org/groups/cg/agent-conformance/participants/).
-- **AEP contributions:** Public proposals address non-shipped services, merchant-domain authenticity and compact signed verification summaries. See the [editorial decisions and implementation status](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/main/COMMENT-ROUND.md).
+## Implementations
 
-## Status and licensing
+The [implementation directory](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/IMPLEMENTATIONS.md) includes an independent signing node, an [independent verifier](https://github.com/Swarnabha753/vrp-independent-verifier), BizPlug’s verification tool and HemmaBo’s commercial reference implementation. [Add your implementation](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/IMPLEMENTATIONS.md#get-listed).
 
-Current public specification: **v0.1 draft**.
+## Standards and collaboration
 
-Specification and documentation: **CC0-1.0**. Reference verification code and conformance vectors: **Apache-2.0**.
+- **IETF** · [Individual Internet-Draft](https://datatracker.ietf.org/doc/draft-abbas-vrp-offer-verification/) by Rouiada Abbas. This draft has no formal IETF endorsement.
+- **IANA** · [Provisional registration](https://www.iana.org/assignments/well-known-uris/) of `vacation-rental.json`.
+- **W3C** · Rouiada Abbas participates in the [Agent Conformance and Benchmarking Community Group](https://www.w3.org/groups/cg/agent-conformance/participants/).
+- **A-Comm Evidence Protocol** · [Editorial decisions](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/main/COMMENT-ROUND.md) cover lodging and verification proposals.
 
-[Questions and contributions](https://github.com/vacationrentalprotocol/vrp-spec/issues) are welcome.
+## Governance and community
+
+Rouiada Abbas created VRP. [Three maintainers](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/MAINTAINERS.md) review changes under the [published governance rules](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/GOVERNANCE.md).
+
+[Ask a question](https://github.com/vacationrentalprotocol/vrp-spec/issues) · [Review proposals](https://github.com/vacationrentalprotocol/vrp-spec/pulls) · [Report a security issue privately](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/SECURITY.md)
+
+Specification and documentation · CC0-1.0  
+Reference verification code and test vectors · Apache-2.0
