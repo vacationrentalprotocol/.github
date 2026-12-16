@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/vacationrentalprotocol/.github/main/profile/vrp.png" alt="VRP" width="92"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/vacationrentalprotocol/.github/92f3ed6d9ca71dd0af7ae8fe79df1933269955b2/profile/vrp.svg" alt="VRP" width="92"></p>
 <h1 align="center">Vacation Rental Protocol</h1>
 <p align="center"><strong>An open protocol for verifying stay offers signed by a host’s domain.</strong></p>
 <p align="center"><a href="https://vacationrentalprotocol.com/implement">Implementation guide</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/spec/v0.1.md">Specification</a> · <a href="https://vacationrentalprotocol.com/verify">Verify an offer</a> · <a href="https://github.com/vacationrentalprotocol/vrp-spec/blob/main/CONTRIBUTING.md">Contribute</a></p>
@@ -51,7 +51,7 @@ The [implementation directory](https://github.com/vacationrentalprotocol/vrp-spe
 
 Rouiada Abbas created VRP. [Three maintainers](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/MAINTAINERS.md) review changes under the [published governance rules](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/GOVERNANCE.md).
 
-[Ask a question](https://github.com/vacationrentalprotocol/vrp-spec/issues) · [Review proposals](https://github.com/vacationrentalprotocol/vrp-spec/pulls) · [Report a security issue privately](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/SECURITY.md)
+[Ask a question](https://github.com/vacationrentalprotocol/vrp-spec/issues) · [Roadmap](https://github.com/vacationrentalprotocol/.github/blob/main/profile/ROADMAP.md) · [Review proposals](https://github.com/vacationrentalprotocol/vrp-spec/pulls) · [Report a security issue privately](https://github.com/vacationrentalprotocol/vrp-spec/blob/main/SECURITY.md)
 
 Specification and documentation · CC0-1.0  
 Reference verification code and test vectors · Apache-2.0
