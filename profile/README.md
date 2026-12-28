@@ -58,3 +58,6 @@ Rouiada Abbas created VRP. [Three maintainers](https://github.com/vacationrental
 
 Specification and documentation · CC0-1.0  
 Reference verification code and test vectors · Apache-2.0
+
+
+[Sponsor VRP development](https://github.com/sponsors/HemmaBo-se). Sponsorship goes to Rouiada Abbas, author and lead maintainer. It is voluntary and gives no say over the specification.
